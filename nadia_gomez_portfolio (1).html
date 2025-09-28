@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nadia Gomez — Portfolio</title>
+  <meta name="description" content="Healthcare operator focused on compassionate, high-impact elder care. Program expansion, utilization, and patient experience results." />
+  <link rel="canonical" href="https://yourdomain.com/" />
+  <meta property="og:title" content="Nadia Gomez — Portfolio" />
+  <meta property="og:description" content="Program expansion, utilization, and patient experience results." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com/" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta name="theme-color" content="#d4b483" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nadia Gomez",
+    "url": "https://yourdomain.com/",
+    "sameAs": ["https://github.com/", "https://www.linkedin.com/in/gomeznadia/"]
+  }
+  </script>
+  <style>
+    :root{
+      --bg: #0e0e0e; /* near black */
+      --text: #f5f2e9; /* warm beige */
+      --muted:#c8c3b6; /* muted sand */
+      --card:#161615; /* deep charcoal */
+      --accent:#d4b483; /* tan accent */
+      --ring: #f0e7d8; /* pale highlight */
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#ffffff; --text:#161615; --muted:#6b6a64; --card:#f6f5f2; --accent:#b99362; --ring:#efe8d9; }
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; padding:0; background:var(--bg); color:var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";}
+    a{color:inherit}
+    .container{max-width:1100px; margin:0 auto; padding:24px}
+    .nav{position:sticky; top:0; backdrop-filter:saturate(180%) blur(8px); background:color-mix(in oklab, var(--bg) 85%, transparent); border-bottom:1px solid color-mix(in oklab, var(--text) 15%, transparent);}
+    .nav-inner{display:flex; gap:16px; align-items:center; justify-content:space-between; padding:14px 24px}
+    .brand{font-weight:700; letter-spacing:0.2px}
+    .nav a{opacity:0.9; text-decoration:none; padding:8px 10px; border-radius:10px}
+    .nav a:hover{background:color-mix(in oklab, var(--text) 10%, transparent)}
+
+    .hero{display:grid; grid-template-columns:1.1fr 0.9fr; gap:28px; align-items:center; padding:54px 24px}
+    .hero h1{font-size:clamp(32px, 6vw, 52px); margin:0 0 8px}
+    .hero p{font-size:clamp(16px, 2.5vw, 18px); color:var(--muted)}
+    .cta{display:flex; gap:12px; margin-top:20px}
+    .btn{background:var(--accent); color:white; padding:12px 16px; border-radius:12px; text-decoration:none; font-weight:600; border:1px solid color-mix(in oklab, var(--accent) 70%, black);}
+    .btn.secondary{background:transparent; color:var(--accent); border:1px solid var(--accent)}
+    .head{display:flex; align-items:end; justify-content:space-between; gap:12px; margin:12px 0 18px}
+    .head h2{margin:0; font-size:clamp(22px, 3.5vw, 28px)}
+
+    .card-grid{display:grid; grid-template-columns:repeat(12, 1fr); gap:16px}
+    .card{grid-column: span 6; padding:14px; border-radius:16px; background:var(--card); border:1px solid color-mix(in oklab, var(--text) 10%, transparent)}
+    .card:hover{outline:2px solid color-mix(in oklab, var(--ring) 40%, transparent)}
+    .card h3{margin:4px 0 4px; font-size:18px}
+    .card p{margin:0; color:var(--muted)}
+    .chip{display:inline-block; font-size:12px; padding:4px 8px; border-radius:999px; border:1px solid color-mix(in oklab, var(--text) 12%, transparent); margin:6px 6px 0 0; color:var(--muted)}
+    .card img{width:100%; aspect-ratio: 16/9; object-fit:cover; border-radius:12px; background:#0f172a}
+
+    .about{display:grid; grid-template-columns: 1fr 1fr; gap:16px}
+
+    .timeline{border-left:2px dashed color-mix(in oklab, var(--text) 15%, transparent); padding-left:14px}
+    .timeline-item{margin:12px 0}
+    .timeline-item h4{margin:0 0 4px}
+    .timeline-item p{margin:0; color:var(--muted)}
+
+    .skills{display:flex; flex-wrap:wrap; gap:8px}
+
+    .contact{display:grid; grid-template-columns:1.1fr 0.9fr; gap:16px}
+    .field{display:flex; flex-direction:column; gap:6px; margin-bottom:10px}
+    input, textarea{background:transparent; color:var(--text); border:1px solid color-mix(in oklab, var(--text) 12%, transparent); border-radius:12px; padding:10px}
+    input:focus, textarea:focus{outline:2px solid var(--ring)}
+
+    footer{padding:40px 24px; color:var(--muted); text-align:center}
+
+    @media (max-width: 900px){
+      .hero, .about, .contact{grid-template-columns: 1fr}
+      .card{grid-column: span 12}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav" role="banner">
+    <div class="nav-inner container">
+      <a class="brand" href="#top" aria-label="Home">Nadia Gomez</a>
+      <nav aria-label="Primary">
+        <a href="#projects">Highlights</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.linkedin.com/in/gomeznadia/" aria-label="View LinkedIn">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-label="Intro">
+      <div>
+        <h1>Healthcare operator focused on compassionate, high‑impact elder care.</h1>
+        <p>I’m a driven healthcare professional specializing in mobile dentistry and senior care. I scale programs, optimize utilization, and elevate patient experience through data‑informed operations and empathetic leadership.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">See impact</a>
+          <a class="btn secondary" href="mailto:nadia.a.gomez.g@gmail.com">Email me</a>
+        </div>
+        <div style="margin-top:20px">
+          <span class="chip" aria-label="Location">📍 Southern California</span>
+          <span class="chip" aria-label="Availability">🤝 Let’s work together</span>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517697471339-4aa32003c11a?q=80&w=1200&auto=format&fit=crop" alt="Desk setup with laptop and coffee" style="width:100%; border-radius:16px; border:1px solid color-mix(in oklab, var(--text) 10%, transparent);" />
+    </section>
+
+    <section id="projects" aria-label="Featured projects">
+      <div class="head">
+        <h2>Impact Highlights</h2>
+        <a href="#contact" class="btn secondary">Hire me</a>
+      </div>
+      <div class="card-grid">
+        <!-- Impact 1 -->
+        <article class="card" aria-labelledby="p1-title">
+          <img src="https://images.unsplash.com/photo-1587351021322-8d7576c528b3?q=80&w=1400&auto=format&fit=crop" alt="Map markers across Southern California" />
+          <h3 id="p1-title">Scaled Market Reach: 2 → 20+ Sites</h3>
+          <p>Expanded operations from 2 sites to 20 PACE locations plus an Assisted Living program across Los Angeles, Inland Empire, Orange County, and San Diego, coordinating care in centers and private homes.</p>
+          <div>
+            <span class="chip">Program Expansion</span>
+            <span class="chip">Operations</span>
+            <span class="chip">Elder Care</span>
+          </div>
+        </article>
+        <!-- Impact 2 -->
+        <article class="card" aria-labelledby="p2-title">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1400&auto=format&fit=crop" alt="Upward graph representing utilization" />
+          <h3 id="p2-title">Exceeded Utilization Targets</h3>
+          <p>Surpassed utilization goals by 5% in 2024 and up to 15% in 2025 while maintaining high‑quality service standards.</p>
+          <div>
+            <span class="chip">Capacity Planning</span>
+            <span class="chip">Quality</span>
+            <span class="chip">Stakeholder Alignment</span>
+          </div>
+        </article>
+        <!-- Impact 3 -->
+        <article class="card" aria-labelledby="p3-title">
+          <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?q=80&w=1400&auto=format&fit=crop" alt="Patient support and care" />
+          <h3 id="p3-title">Patient Experience & De‑escalation</h3>
+          <p>Resolved 47 of 53 complaints over two years from a census of ~5,000 patients — a 1.06% grievance rate with an 89% resolution rate.</p>
+          <div>
+            <span class="chip">Patient Experience</span>
+            <span class="chip">De‑escalation</span>
+            <span class="chip">Process Improvement</span>
+          </div>
+        </article>
+        <!-- Impact 4 -->
+        <article class="card" aria-labelledby="p4-title">
+          <img src="https://images.unsplash.com/photo-1582719478250-5f3c3b8c7e68?q=80&w=1400&auto=format&fit=crop" alt="Clinical collaboration" />
+          <h3 id="p4-title">Clinical Partnerships for Access</h3>
+          <p>Collaborated with rheumatologists to support low‑income TMD patients with prevention, guidance, and custom appliances to reduce pain and improve well‑being.</p>
+          <div>
+            <span class="chip">Clinical Ops</span>
+            <span class="chip">Community Health</span>
+            <span class="chip">TMD</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about" aria-label="About me" style="margin-top:56px">
+      <div>
+        <div class="head"><h2>About</h2></div>
+        <p>I am a dedicated healthcare professional with a passion for serving older adults. I thrive on complex operational challenges, building compassionate teams, and driving measurable outcomes that improve access and patient comfort in mobile dentistry.</p>
+        <div class="skills" style="margin-top:10px">
+          <span class="chip">Operations</span>
+          <span class="chip">Elder Care</span>
+          <span class="chip">Patient Experience</span>
+          <span class="chip">Program Expansion</span>
+          <span class="chip">Team Leadership</span>
+        </div>
+      </div>
+      <div>
+        <div class="head"><h2>Experience & Education</h2></div>
+        <div class="timeline" aria-label="Experience timeline">
+          <div class="timeline-item">
+            <h4>Clinical Market Director — Enable Dental <span style="color:var(--muted); font-weight:500">(2023–Present)</span></h4>
+            <p>Lead market growth across Southern California; exceeded utilization goals and elevated quality metrics.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>Clinical Collaboration — Rheumatology Partners <span style="color:var(--muted); font-weight:500">(2022)</span></h4>
+            <p>Supported low‑income TMD patients with preventive care, guidance, and custom appliances.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>M.S. Orofacial Pain & Oral Medicine — USC Herman Ostrow</h4>
+            <p>2019–2023 · Los Angeles, CA</p>
+          </div>
+          <div class="timeline-item">
+            <h4>Doctor of Dental Surgery — Universidad de Guadalajara (CUCS)</h4>
+            <p>2008–2013 · Guadalajara, Mexico</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-label="Contact" style="margin-top:56px">
+      <div>
+        <div class="head"><h2>Let’s Work Together</h2></div>
+        <form name="contact" method="POST" data-netlify="true" onsubmit="this.reset();alert('Thanks! I\'ll get back to you soon.')" aria-label="Contact form">
+          <input type="hidden" name="form-name" value="contact" />
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </div>
+      <aside aria-label="Links & Testimonials">
+        <div class="card">
+          <h3>Contact</h3>
+          <p><a href="mailto:nadia.a.gomez.g@gmail.com">nadia.a.gomez.g@gmail.com</a><br/>(424) 431‑9212<br/><a href="https://www.linkedin.com/in/gomeznadia/">LinkedIn: gomeznadia</a></p>
+          <h3 style="margin-top:16px">Testimonials</h3>
+          <p style="font-style:italic">“I have witnessed firsthand her professionalism, patience, and commitment to solving complex logistical and clinical problems… exceptionally well‑suited for this path.”</p>
+          <p style="margin-top:4px">— Jason Chen, DDS · <a href="mailto:jasonschen0813@gmail.com">Email</a> · (626) 429‑6653</p>
+          <h3 style="margin-top:16px">Personal</h3>
+          <p>Dog rescue advocate, weekend town‑explorer, and Latin dance enthusiast.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>© <span id="year"></span> Nadia Gomez. Built with plain HTML/CSS. <a href="#top">Back to top ↑</a></p>
+  </footer>
+
+  <script>
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Smooth scroll for users who don't prefer reduced motion
+    if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      document.querySelectorAll('a[href^="#"]').forEach(a=>{
+        a.addEventListener('click', e=>{ const id=a.getAttribute('href').slice(1); const el=document.getElementById(id); if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth'});} });
+      });
+    }
+  </script>
+</body>
+</html>
